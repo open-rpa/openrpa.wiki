@@ -24,3 +24,6 @@ Configure the robot to work ["offline"](https://openrpa.openrpa.dk/pages/offline
 [Known-Issues](https://github.com/open-rpa/openrpa/wiki/Known-Issues)
 
 [Requirements](https://github.com/open-rpa/openrpa/wiki/Requirements)
+
+[Building from source](https://github.com/open-rpa/openrpa/wiki/Building-from-source-notes)
+

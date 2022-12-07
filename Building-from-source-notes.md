@@ -15,7 +15,7 @@ You can ignore those and install those using the PatchVSCode project. Right clic
 ( press accept to override and allow to run as admin .. this will happen once per dotnet version needed, right now 4 times )
 
 Close visual studio and reopen openrpa.sln 
-Now you need to remove the two installer projects under the "installer" folder ( or [install vix](https://marketplace.visualstudio.com/items?itemName=WixToolset.WixToolsetVisualStudio2022Extension) )
+Now you need to remove the two installer projects under the "installer" folder ( or [install vix](https://wixtoolset.org/) )
 
 Now, certain projects will only compile if you have the prerequisites installed, like SAP require you to SAP GUI client installed, remove all the projects where you don't meet the requirements ...
 

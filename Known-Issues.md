@@ -7,6 +7,8 @@ IFrames are not supported in Internet explorer
 
 Framesets and Iframe is not supported in xpath mode in IE
 
+There is only limited support for Framesets and Iframe in nm (chrome/edge/Firefox) most significantly, highlighting and physical clicks are often not supported.
+
 Virtual clicking and setting values are not working in some version of oracle JVM
 
 Robot cannot be run from an UNC share or special One/dropbox/G-drive, all files **must** be located on the local pc.

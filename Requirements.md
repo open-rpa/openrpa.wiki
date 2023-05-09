@@ -1,6 +1,3 @@
-The robot uses CEF to show the login page and the getting started page. 
-On windows 7 this requires [2015 C++ Redistributable](https://www.microsoft.com/en-us/download/details.aspx?id=48145) to be installed.
-
 The HD robot solution, if using FreeRDP requires [2013 C++ Redistributable](https://www.microsoft.com/en-us/download/details.aspx?id=40784) to be installed.
 
 A "base robot" will use between 200 and 350 mb RAM depending on the amount of workflows, detectors etc. your current user has access too.

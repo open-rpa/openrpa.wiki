@@ -17,8 +17,8 @@ If recording on a computer with multiple screens, try and only use the primary m
 Recording with windows display settings where Scale and layout is not set to 100% will not work.
 ( you can change this back to a non 100% value after recording, if all clicks are virtual )
 
-![right click desktop and select display settings](https://github.com/open-rpa/openrpa/raw/master/docs/img/dpi1.png)
-![Set scale to 100%](https://github.com/open-rpa/openrpa/raw/master/docs/img/dpi2.png)
+![right click desktop and select display settings](https://github.com/open-rpa/openrpa/blob/c8bf896226f61c9fba2e91055fbe57f94eb93428/docs/img/dpi1.png?raw=true)
+![Set scale to 100%](https://github.com/open-rpa/openrpa/blob/c8bf896226f61c9fba2e91055fbe57f94eb93428/docs/img/dpi2.png?raw=true)
 
 Disabling the embedded python and using the locally installed version will not work with anaconda python. 
 A normal python install should work with version 3.5 and up to 3.7 ( needed if you want to use tkinter )

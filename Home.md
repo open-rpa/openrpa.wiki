@@ -2,7 +2,7 @@ Here is a short description of different parts of the robot
 
 Working with [Workitems](https://docs.openiap.io/docs/flow/Workitems.html)
 
-[Recording](https://openrpa.openrpa.dk/pages/recording) with the robot
+[Recording](https://docs.openiap.io/docs/openrpa/Recording.html) with the robot
 
 Basic [debugging](https://openrpa.openrpa.dk/pages/debugging) in robot workflows
 

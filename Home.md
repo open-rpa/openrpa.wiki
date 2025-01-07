@@ -4,26 +4,26 @@ Working with [Workitems](https://docs.openiap.io/docs/flow/Workitems.html)
 
 [Recording](https://docs.openiap.io/docs/openrpa/Recording.html) with the robot
 
-Basic [debugging](https://openrpa.openrpa.dk/pages/debugging) in robot workflows
+Basic [debugging](https://docs.openiap.io/docs/openrpa/Debugging.html) in robot workflows
 
-Working with the [selector window](https://openrpa.openrpa.dk/pages/selector-window)
+Working with the [selector window](https://docs.openiap.io/docs/openrpa/Selector-Window.html)
 
-Demystifying the [type text activity](https://openrpa.openrpa.dk/pages/typetext-syntax) syntax 
+Demystifying the [type text activity](https://docs.openiap.io/docs/activities/Typetext-Syntax.html) syntax 
 
-All most complete list of [basic activities](https://openrpa.openrpa.dk/pages/activities) in [Japanese](https://openrpa.openrpa.dk/pages/activities.jp) (thank you Hammock Corporation)
+All most complete list of [basic activities](https://docs.openiap.io/docs/activities/Basic-Activities.html) in [Japanese](https://docs.openiap.io/docs/activities/Basic-Activities.jp.html) (thank you Hammock Corporation)
 
-Working with [detectors](https://openrpa.openrpa.dk/pages/detectors)
+Working with [detectors](https://docs.openiap.io/docs/openrpa/Detectors.html#detectors)
 
-How to connect the robot with [Chrome and Firefox](https://openrpa.openrpa.dk/pages/nativemessaging)
+How to connect the robot with [Chrome and Firefox](https://docs.openiap.io/docs/activities/Native-Messaging.html)
 
-The basics behind the [plugin model](https://openrpa.openrpa.dk/pages/plugin-model) used by the robot
+The basics behind the [plugin model](https://docs.openiap.io/docs/activities/Plugin-Script-Activities.html) used by the robot
 
 
-Configure the robot to work ["offline"](https://openrpa.openrpa.dk/pages/offline) by not being connected to an OpenFlow instance.
+Configure the robot to work ["offline"](https://docs.openiap.io/docs/openrpa/Offline.html) by not being connected to an OpenFlow instance.
 
-[Known-Issues](https://github.com/open-rpa/openrpa/wiki/Known-Issues)
+[Known-Issues](https://docs.openiap.io/docs/openrpa/Known-Issues.html)
 
-[Requirements](https://github.com/open-rpa/openrpa/wiki/Requirements)
+[Requirements](https://docs.openiap.io/docs/openrpa/Requirements.html)
 
-[Building from source](https://github.com/open-rpa/openrpa/wiki/Building-from-source-notes)
+[Building from source](https://docs.openiap.io/docs/openrpa/Building-From-Source.html)
 

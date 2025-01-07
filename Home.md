@@ -1,6 +1,6 @@
 Here is a short description of different parts of the robot
 
-Working with [Workitems](https://github.com/open-rpa/openrpa/wiki/Workitems)
+Working with [Workitems](https://docs.openiap.io/docs/flow/Workitems.html)
 
 [Recording](https://openrpa.openrpa.dk/pages/recording) with the robot
 
